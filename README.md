@@ -6,6 +6,6 @@
   <img src="./preview.png" alt="Lotervise WebGPU Portfolio Preview" width="85%" />
 </a>
 
-<sub>Click the preview to open <b>lotervise.github.io</b> (WebGPU 3D + fallback for all devices)</sub>
+### Click the preview to open lotervise.github.io (WebGPU 3D + fallback for all devices)
 
 </div>
