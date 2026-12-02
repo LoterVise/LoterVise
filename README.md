@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**LoterVise/LoterVise** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Interactive 3D Developer Portfolio (WebGPU)
 
-Here are some ideas to get you started:
+<a href="https://lotervise.github.io/">
+  <img src="./preview.png" alt="Lotervise WebGPU Portfolio Preview" width="85%" />
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br /><br />
+
+<sub>Click the preview or button above to open <b>lotervise.github.io</b> (WebGPU 3D + fallback for all devices)</sub>
+
+</div>
